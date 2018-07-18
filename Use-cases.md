@@ -1,1 +1,0 @@
-![](C:\Users\Natalia_Sharovatova\Documents\Data\Coach me\Use cases)
